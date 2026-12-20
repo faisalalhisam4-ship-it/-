@@ -479,7 +479,7 @@ body[data-mode="solve"] .sh-x{display:none!important}
 </section>
 <header>
 <h1>📚 مصمم البحوث المدرسية الذكي</h1>
-<p>يخطط البحث أولاً ثم يكتب كل قسم على حدة، ويرقّم الصفحات ويضع الفهرس في النهاية. <span class="note" id="ver">• إصدار ٢٨-١٠-٢٠٢٦ (٣١)</span></p>
+<p>يخطط البحث أولاً ثم يكتب كل قسم على حدة، ويرقّم الصفحات ويضع الفهرس في النهاية. <span class="note" id="ver">• إصدار ٢٨-١٠-٢٠٢٦ (٣٢)</span></p>
 <div class="row" style="margin-top:10px"><span class="note">🎨 ألوان الواجهة:</span><select id="uiTheme" style="width:auto"><option value="green">أخضر</option><option value="blue">أزرق</option><option value="purple">بنفسجي</option><option value="orange">برتقالي</option><option value="slate">رمادي</option></select><label class="note" style="margin:0;display:flex;gap:6px;align-items:center"><input type="checkbox" id="animToggle" style="width:auto"> 🌀 خلفية متحركة</label></div>
 </header>
 <main>
@@ -556,39 +556,39 @@ const CUR={
 const SIZES={short:{n:6,w:180},mid:{n:8,w:260},long:{n:10,w:340}};
 const $=id=>document.getElementById(id);
 const THEMES=[
-  {n:"أزرق ملكي",pc:"#244B91",pl:"#D7E3F7",pl2:"#EFF4FC",ac:"#D6AA55",dk:"#10213F",c:"b",h:"h-bar",b:"bgt",f:"'El Messiri',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"},
+  {n:"أزرق ملكي",pc:"#244B91",pl:"#D7E3F7",pl2:"#EFF4FC",ac:"#D6AA55",dk:"#10213F",c:"b",h:"h-bar",b:"bgt",f:"'Cairo',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"},
   {n:"زمردي فاخر",pc:"#08745D",pl:"#CBE8DD",pl2:"#EDF8F3",ac:"#D7B56D",dk:"#10352E",c:"a",h:"h-under",b:"bgf",f:"'Amiri',serif",bf:"'Almarai',Tahoma,sans-serif"},
-  {n:"ليلي وذهبي",pc:"#25345D",pl:"#DED9C5",pl2:"#F6F2E7",ac:"#C6A45D",dk:"#10182E",c:"h",h:"h-slant",b:"bgr",f:"'Lalezar',serif",bf:"'Tajawal',Tahoma,sans-serif"},
-  {n:"تركواز هادئ",pc:"#087E8B",pl:"#C8E8EA",pl2:"#EFF9F9",ac:"#E5A85B",dk:"#12353D",c:"c",h:"h-box",b:"bgt",f:"'Reem Kufi',sans-serif",bf:"'Cairo',Tahoma,sans-serif"},
+  {n:"ليلي وذهبي",pc:"#25345D",pl:"#DED9C5",pl2:"#F6F2E7",ac:"#C6A45D",dk:"#10182E",c:"h",h:"h-slant",b:"bgr",f:"'Amiri',serif",bf:"'Tajawal',Tahoma,sans-serif"},
+  {n:"تركواز هادئ",pc:"#087E8B",pl:"#C8E8EA",pl2:"#EFF9F9",ac:"#E5A85B",dk:"#12353D",c:"c",h:"h-box",b:"bgt",f:"'Cairo',sans-serif",bf:"'Cairo',Tahoma,sans-serif"},
   {n:"عنابي ملكي",pc:"#842B45",pl:"#EBD1D9",pl2:"#FBF0F3",ac:"#D7A75D",dk:"#321923",c:"d",h:"h-fill",b:"bgf",f:"'Amiri',serif",bf:"'Tajawal',Tahoma,sans-serif"},
-  {n:"بنفسجي مخملي",pc:"#6941A5",pl:"#E2D8F2",pl2:"#F6F1FB",ac:"#D6B36B",dk:"#24183B",c:"e",h:"h-chip",b:"bgr",f:"'El Messiri',sans-serif",bf:"'Almarai',Tahoma,sans-serif"},
+  {n:"بنفسجي مخملي",pc:"#6941A5",pl:"#E2D8F2",pl2:"#F6F1FB",ac:"#D6B36B",dk:"#24183B",c:"e",h:"h-chip",b:"bgr",f:"'Cairo',sans-serif",bf:"'Almarai',Tahoma,sans-serif"},
   {n:"أزرق محيطي",pc:"#17608A",pl:"#D0E5F1",pl2:"#F0F7FB",ac:"#E1B45E",dk:"#102D43",c:"f",h:"h-line",b:"bgd",f:"'Cairo',sans-serif",bf:"'Mada',Tahoma,sans-serif"},
   {n:"زيتوني راقٍ",pc:"#586C32",pl:"#DDE6C9",pl2:"#F4F7EC",ac:"#C99D4A",dk:"#29351D",c:"g",h:"h-under",b:"bgf",f:"'Amiri',serif",bf:"'Tajawal',Tahoma,sans-serif"},
-  {n:"طوبي دافئ",pc:"#A4472D",pl:"#F0D7CB",pl2:"#FCF2ED",ac:"#D9A34E",dk:"#42251D",c:"i",h:"h-stripe",b:"bgr",f:"'Lalezar',serif",bf:"'Cairo',Tahoma,sans-serif"},
-  {n:"فضي وفحمي",pc:"#465568",pl:"#D8E0E8",pl2:"#F1F4F7",ac:"#B78D4B",dk:"#202A37",c:"j",h:"h-box",b:"bgs",f:"'Reem Kufi',sans-serif",bf:"'Almarai',Tahoma,sans-serif"},
-  {n:"وردي ناعم",pc:"#A63C70",pl:"#F1D5E4",pl2:"#FCF1F7",ac:"#D6A85D",dk:"#3B1E31",c:"e",h:"h-chip",b:"bgt",f:"'El Messiri',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"},
+  {n:"طوبي دافئ",pc:"#A4472D",pl:"#F0D7CB",pl2:"#FCF2ED",ac:"#D9A34E",dk:"#42251D",c:"i",h:"h-stripe",b:"bgr",f:"'Amiri',serif",bf:"'Cairo',Tahoma,sans-serif"},
+  {n:"فضي وفحمي",pc:"#465568",pl:"#D8E0E8",pl2:"#F1F4F7",ac:"#B78D4B",dk:"#202A37",c:"j",h:"h-box",b:"bgs",f:"'Cairo',sans-serif",bf:"'Almarai',Tahoma,sans-serif"},
+  {n:"وردي ناعم",pc:"#A63C70",pl:"#F1D5E4",pl2:"#FCF1F7",ac:"#D6A85D",dk:"#3B1E31",c:"e",h:"h-chip",b:"bgt",f:"'Cairo',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"},
   {n:"أزرق سماوي",pc:"#2676A9",pl:"#D2EAF7",pl2:"#F1F9FD",ac:"#DCA95B",dk:"#17374C",c:"b",h:"h-bar",b:"bgd",f:"'Cairo',sans-serif",bf:"'Mada',Tahoma,sans-serif"},
   {n:"قهوة وكريمي",pc:"#70513D",pl:"#E8D9CB",pl2:"#F8F2EC",ac:"#C49B5A",dk:"#30251F",c:"f",h:"h-under",b:"bgf",f:"'Amiri',serif",bf:"'Almarai',Tahoma,sans-serif"},
-  {n:"أخضر غابة",pc:"#285C46",pl:"#D0E2D5",pl2:"#F0F6F1",ac:"#C6A05B",dk:"#152D24",c:"a",h:"h-fill",b:"bgs",f:"'Reem Kufi',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"},
-  {n:"نحاسي أنيق",pc:"#98602C",pl:"#EEDDC7",pl2:"#FAF4EB",ac:"#344C68",dk:"#352719",c:"d",h:"h-slant",b:"bgr",f:"'Lalezar',serif",bf:"'Cairo',Tahoma,sans-serif"},
+  {n:"أخضر غابة",pc:"#285C46",pl:"#D0E2D5",pl2:"#F0F6F1",ac:"#C6A05B",dk:"#152D24",c:"a",h:"h-fill",b:"bgs",f:"'Cairo',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"},
+  {n:"نحاسي أنيق",pc:"#98602C",pl:"#EEDDC7",pl2:"#FAF4EB",ac:"#344C68",dk:"#352719",c:"d",h:"h-slant",b:"bgr",f:"'Amiri',serif",bf:"'Cairo',Tahoma,sans-serif"},
   {n:"نيلي كلاسيكي",pc:"#3D438B",pl:"#D9DCF3",pl2:"#F2F2FC",ac:"#C5A45D",dk:"#1D2046",c:"c",h:"h-box",b:"bgt",f:"'Amiri',serif",bf:"'Almarai',Tahoma,sans-serif"},
-  {n:"برقوقي",pc:"#70405E",pl:"#E9D8E4",pl2:"#F8F1F6",ac:"#C8A15C",dk:"#321E2D",c:"h",h:"h-stripe",b:"bgf",f:"'El Messiri',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"},
+  {n:"برقوقي",pc:"#70405E",pl:"#E9D8E4",pl2:"#F8F1F6",ac:"#C8A15C",dk:"#321E2D",c:"h",h:"h-stripe",b:"bgf",f:"'Cairo',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"},
   {n:"رملي صحراوي",pc:"#92703C",pl:"#EEE2C9",pl2:"#FBF7EF",ac:"#426A70",dk:"#332A1D",c:"g",h:"h-line",b:"bgs",f:"'Amiri',serif",bf:"'Mada',Tahoma,sans-serif"},
-  {n:"فحمي فاخر",pc:"#343B45",pl:"#D9DDE2",pl2:"#F2F4F6",ac:"#D1AA62",dk:"#15191F",c:"j",h:"h-under",b:"bgd",f:"'Lalezar',serif",bf:"'Cairo',Tahoma,sans-serif"},
-  {n:"ياقوتي",pc:"#9A2940",pl:"#F0D2D8",pl2:"#FCF1F3",ac:"#DDB46D",dk:"#391721",c:"i",h:"h-chip",b:"bgr",f:"'Reem Kufi',sans-serif",bf:"'Almarai',Tahoma,sans-serif"},
-{n:"حبر وورق",pc:"#3b3a36",pl:"#dcd7cc",pl2:"#f5f2ea",c:"d",h:"h-line",b:"bgs",f:"'Lalezar',serif",bf:"'Cairo',Tahoma,sans-serif"},
-{n:"شمس الأصيل",pc:"#b7791f",pl:"#f6e7b8",pl2:"#fdf7e4",c:"a",h:"h-chip",b:"bgt",f:"'Changa',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"},
-{n:"بحر عميق",pc:"#123b5c",pl:"#c9dded",pl2:"#eaf2f9",c:"j",h:"h-stripe",b:"bgd",f:"'El Messiri',sans-serif",bf:"'Mada',Tahoma,sans-serif"},
+  {n:"فحمي فاخر",pc:"#343B45",pl:"#D9DDE2",pl2:"#F2F4F6",ac:"#D1AA62",dk:"#15191F",c:"j",h:"h-under",b:"bgd",f:"'Amiri',serif",bf:"'Cairo',Tahoma,sans-serif"},
+  {n:"ياقوتي",pc:"#9A2940",pl:"#F0D2D8",pl2:"#FCF1F3",ac:"#DDB46D",dk:"#391721",c:"i",h:"h-chip",b:"bgr",f:"'Cairo',sans-serif",bf:"'Almarai',Tahoma,sans-serif"},
+{n:"حبر وورق",pc:"#3b3a36",pl:"#dcd7cc",pl2:"#f5f2ea",c:"d",h:"h-line",b:"bgs",f:"'Amiri',serif",bf:"'Cairo',Tahoma,sans-serif"},
+{n:"شمس الأصيل",pc:"#b7791f",pl:"#f6e7b8",pl2:"#fdf7e4",c:"a",h:"h-chip",b:"bgt",f:"'Tajawal',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"},
+{n:"بحر عميق",pc:"#123b5c",pl:"#c9dded",pl2:"#eaf2f9",c:"j",h:"h-stripe",b:"bgd",f:"'Cairo',sans-serif",bf:"'Mada',Tahoma,sans-serif"},
 {n:"ورد الرمال",pc:"#9a4a3c",pl:"#f2d9cf",pl2:"#fbeee9",c:"f",h:"h-box",b:"bgr",f:"'Amiri',serif",bf:"'Almarai',Tahoma,sans-serif"},
-{n:"ياسمين",pc:"#3f7d5c",pl:"#d6eee2",pl2:"#f1faf5",c:"g",h:"h-under",b:"bgf",f:"'Reem Kufi',sans-serif",bf:"'Cairo',Tahoma,sans-serif"},
-{n:"ليلك",pc:"#6d5a9c",pl:"#e5def4",pl2:"#f6f3fb",c:"h",h:"h-chip",b:"bgd",f:"'Lalezar',serif",bf:"'Changa',Tahoma,sans-serif"},
-{n:"معدن",pc:"#4b5563",pl:"#dfe3e8",pl2:"#f3f5f7",c:"b",h:"h-slant",b:"bggrid",f:"'Changa',sans-serif",bf:"'Almarai',Tahoma,sans-serif"},
-{n:"شفق",pc:"#b84a62",pl:"#f5d6dd",pl2:"#fdf0f3",c:"i",h:"h-bar",b:"bgt",f:"'El Messiri',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"}
+{n:"ياسمين",pc:"#3f7d5c",pl:"#d6eee2",pl2:"#f1faf5",c:"g",h:"h-under",b:"bgf",f:"'Cairo',sans-serif",bf:"'Cairo',Tahoma,sans-serif"},
+{n:"ليلك",pc:"#6d5a9c",pl:"#e5def4",pl2:"#f6f3fb",c:"h",h:"h-chip",b:"bgd",f:"'Amiri',serif",bf:"'Tajawal',Tahoma,sans-serif"},
+{n:"معدن",pc:"#4b5563",pl:"#dfe3e8",pl2:"#f3f5f7",c:"b",h:"h-slant",b:"bggrid",f:"'Tajawal',sans-serif",bf:"'Almarai',Tahoma,sans-serif"},
+{n:"شفق",pc:"#b84a62",pl:"#f5d6dd",pl2:"#fdf0f3",c:"i",h:"h-bar",b:"bgt",f:"'Cairo',sans-serif",bf:"'Tajawal',Tahoma,sans-serif"}
 ];
 function imgCount(){const v=$('imgs').value;if(v==='custom')return Math.max(0,Math.min(30,parseInt($('nImgs').value)||0));return {none:0,few:3,mid:6,many:10}[v]||0}
 const DESCS={"أزرق ملكي":"أزرق عميق مع عناوين بشريط جانبي، مناسب للعلوم والرياضيات","زمردي فاخر":"أخضر زمردي بأغلفة أنيقة، مناسب للبحوث الشاملة","ليلي وذهبي":"خلفية ليلية بلمسات ذهبية، مناسب للتاريخ والأدب","تركواز هادئ":"تركواز ناعم وعناوين عصرية، مناسب للتقنية والبيئة","عنابي ملكي":"عنابي غامق بعناوين ممتلئة، مناسب للعلوم الإنسانية","بنفسجي مخملي":"بنفسجي هادئ بخلفيات دائرية، مناسب للغة العربية","أزرق محيطي":"أزرق بحري بخطوط مرسومة، مناسب للجغرافيا","زيتوني راقٍ":"زيتوني دافئ يشبه الكتب القديمة، مناسب للتاريخ والدراسات الإسلامية","طوبي دافئ":"طوبي ترابي بعناوين شريطية، مناسب للمواد الاجتماعية","فضي وفحمي":"رمادي معدني بمظهر حديث، مناسب للرياضيات والتقنية","وردي ناعم":"وردي هادئ وخطوط رقيقة، مناسب للمرحلة المتوسطة والابتدائية","أزرق سماوي":"أزرق فاتح منعش، مناسب للإنجليزية والعلوم","قهوة وكريمي":"بني كريمي دافئ، مناسب للمقالات الطويلة","أخضر غابة":"أخضر داكن بحدود سميكة، مناسب للأحياء وعلم البيئة","نحاسي أنيق":"نحاسي بإطار مزدوج، مناسب للفيزياء والكيمياء","نيلي كلاسيكي":"نيلي عميق بأغلفة رسمية، مناسب للبحوث الرسمية","برقوقي":"برقوقي بتدرج ناعم، مناسب للفنون واللغة","رملي صحراوي":"رملي وبرتقالي خفيف، مناسب للجغرافيا والبيئة الصحراوية","فحمي فاخر":"أسود فحمي بلمسة ذهبية، مناسب للعروض الرسمية","ياقوتي":"أحمر ياقوتي جريء، مناسب للمواد التي تحتاج لفت الانتباه","حبر وورق":"حبر أسود على ورق كريمي، أقرب لكراسة مكتوبة يدوياً","شمس الأصيل":"أصفر ذهبي دافئ، مناسب للعروض المدرسية المرحة","بحر عميق":"أزرق داكن بخلفية متدرجة، مناسب للعروض الجريئة","ورد الرمال":"وردي ترابي بأغلفة دائرية، مناسب للمواد الإنسانية","ياسمين":"أخضر فاتح ناعم، مناسب للمرحلة الابتدائية","ليلك":"بنفسجي فاتح بعناوين مستديرة، مناسب للمواد الأدبية","معدن":"رمادي معدني بخطوط حادة، مناسب للتقنية والحاسب","شفق":"وردي شفقي بعناوين شريطية، مناسب للتعبير والفنون"};
-const FONTS_BODY=["'Tajawal',Tahoma,sans-serif","'Cairo',Tahoma,sans-serif","'Almarai',Tahoma,sans-serif","'Mada',Tahoma,sans-serif","'Changa',Tahoma,sans-serif","'Reem Kufi',Tahoma,sans-serif","'El Messiri',Tahoma,sans-serif"];
-const FONTS_TITLE=["'Lalezar',serif","'Amiri',serif","'El Messiri',sans-serif","'Reem Kufi',sans-serif","'Cairo',sans-serif","'Changa',sans-serif","'Almarai',sans-serif","'Mada',sans-serif"];
+const FONTS_BODY=["'Tajawal',Tahoma,sans-serif","'Cairo',Tahoma,sans-serif","'Almarai',Tahoma,sans-serif","'Mada',Tahoma,sans-serif","'Tajawal',Tahoma,sans-serif","'Cairo',Tahoma,sans-serif","'Cairo',Tahoma,sans-serif"];
+const FONTS_TITLE=["'Amiri',serif","'Amiri',serif","'Cairo',sans-serif","'Cairo',sans-serif","'Cairo',sans-serif","'Tajawal',sans-serif","'Almarai',sans-serif","'Mada',sans-serif"];
 const COVERS=['a','b','c','d','e','f','g','h','i','j'];
 const HEADS=['h-line','h-bar','h-fill','h-under','h-box','h-stripe','h-chip','h-slant'];
 const BGS=['','bgf','bgt','bgd','bgs','bgr','bggrid'];
