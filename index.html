@@ -479,7 +479,7 @@ body[data-mode="solve"] .sh-x{display:none!important}
 </section>
 <header>
 <h1>📚 مصمم البحوث المدرسية الذكي</h1>
-<p>يخطط البحث أولاً ثم يكتب كل قسم على حدة، ويرقّم الصفحات ويضع الفهرس في النهاية. <span class="note" id="ver">• إصدار ٢٨-١٠-٢٠٢٦ (٣٠)</span></p>
+<p>يخطط البحث أولاً ثم يكتب كل قسم على حدة، ويرقّم الصفحات ويضع الفهرس في النهاية. <span class="note" id="ver">• إصدار ٢٨-١٠-٢٠٢٦ (٣١)</span></p>
 <div class="row" style="margin-top:10px"><span class="note">🎨 ألوان الواجهة:</span><select id="uiTheme" style="width:auto"><option value="green">أخضر</option><option value="blue">أزرق</option><option value="purple">بنفسجي</option><option value="orange">برتقالي</option><option value="slate">رمادي</option></select><label class="note" style="margin:0;display:flex;gap:6px;align-items:center"><input type="checkbox" id="animToggle" style="width:auto"> 🌀 خلفية متحركة</label></div>
 </header>
 <main>
@@ -917,6 +917,7 @@ function render(d,th){
   for(let i=0;i<7;i++){const m=(lo+hi)/2;if(run(dd,m,2)<=P){best=m;lo=m}else hi=m}
   if(!best){ // أطول من المطلوب حتى بأصغر خط: احذف الصور الداخلية ثم آخر الفقرات
     dd.images=dd.images.slice(0,1);
+    dd.sections.forEach(x=>{x.fig=undefined}); // الصور داخل الأقسام تنحذف أولاً قبل قص أي فقرة
     for(let g=0;run(dd,0.7,2)>P&&g<60;g++){
       const c=dd.sections.filter(s=>!s.kind).map(s=>({s,n:s.paras.length+s.subs.reduce((a,u)=>a+u.paras.length,0)})).sort((a,b)=>b.n-a.n)[0];
       if(!c||c.n<=1)break;
